@@ -1,6 +1,6 @@
 {
   "name": "@webprosp/style",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Éléments visuels de la marque WebProsp à réutiliser sur les sites : signature « Built by WebProsp » avec l'effet glitch « choc ».",
   "license": "UNLICENSED",
   "type": "module",

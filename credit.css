@@ -5,6 +5,7 @@
  * Réglages (variables CSS, à poser sur .wp-credit ou un parent) :
  *   --wp-credit-color   couleur de base du nom (défaut : couleur du texte, currentColor)
  *   --wp-credit-weight  graisse du nom (défaut : 700)
+ *   --wp-credit-font    police du nom seul (défaut : celle de la signature)
  *   --wp-credit-cycle   durée d'un cycle (défaut : 5s ; la salve dure environ 10 % du cycle)
  *   --wp-credit-pink, --wp-credit-cyan, --wp-credit-green  couleurs du glitch
  *   --wp-credit-blend   mode de fusion des calques (défaut : screen, pensé pour un fond sombre ;
@@ -27,6 +28,7 @@
 .wp-credit-glitch {
   position: relative;
   display: inline-block;
+  font-family: var(--wp-credit-font, inherit);
   font-weight: var(--wp-credit-weight, 700);
   color: var(--wp-credit-color, currentColor);
   animation: wp-credit-shock var(--wp-credit-cycle, 5s) infinite steps(1);
